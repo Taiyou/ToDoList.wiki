@@ -4,7 +4,7 @@ This is the page for 2018's new year resolution.
 # Running
  ## 1. Running total 1200 km.
  - 25k for each week.
- - 8 ~10 km x 2 each time
+ - 8 ~10 km x 2 each week
 
  ## 2. Join in over three running competitions
  - Ayahashi marathon
