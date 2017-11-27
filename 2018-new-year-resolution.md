@@ -12,6 +12,7 @@ This is the page for 2018's new year resolution.
  - A new in the end of the year.
 
  ## 3. Keep 68kg for body weights
+ ## 4. Join in a running team
 
 # Salsa
 * Perform Salsa in March
