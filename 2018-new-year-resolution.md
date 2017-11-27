@@ -24,7 +24,8 @@ I would like to have some ideas already, so I would like to develop my practical
 * Take classes
  1. [Deep-Learning-Specialization](https://www.coursera.org/specializations/deep-learning?utm_source=gg&utm_medium=sem&campaignid=917423980&adgroupid=46295378339&device=c&keyword=coursera%20deep%20learning&matchtype=e&network=g&devicemodel=&adpostion=1t1&creativeid=217989182387&hide_mobile_promo&gclid=Cj0KCQiAlpDQBRDmARIsAAW6-DN_MjiJnNx0ff9jwtJFPdYbzbpipf32N1GaCgKGl5L7jSgDFRVsEa0aAjK7EALw_wcB)
  2. [Deep Learning for Business](https://www.coursera.org/learn/deep-learning-business)
- 3. [Data Analyst](https://www.udacity.com/course/data-analyst-nanodegree--nd002)
+ 3. [Deep Learning Nanodegree Foundation](https://www.udacity.com/course/deep-learning-nanodegree-foundation--nd101)
+ 4. [Artificial Intelligence](https://www.udacity.com/ai)
 
 * Try Programming contests
  1. [kaggle-python-tutorial-on-machine-learning](https://www.datacamp.com/community/open-courses/kaggle-python-tutorial-on-machine-learning)
