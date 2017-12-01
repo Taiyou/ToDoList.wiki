@@ -1,6 +1,9 @@
 # 2018 Year Plan
 This is the page for 2018's plan.
 
+# Teaching experience
+ 1. ask to get an opportunity for teaching assistant (TA)
+
 # Ph.D Graduation
 
 # Running
