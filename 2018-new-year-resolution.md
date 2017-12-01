@@ -1,5 +1,7 @@
 # 2018 Year Plan
-This is the page for 2018's new year resolution.
+This is the page for 2018's plan.
+
+# Ph.D Graduation
 
 # Running
  ## 1. Running total 1200 km.
