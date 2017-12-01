@@ -29,7 +29,9 @@ I would like to have some ideas already, so I would like to develop my practical
  2. [Deep Learning for Business](https://www.coursera.org/learn/deep-learning-business)
  3. [Deep Learning Nanodegree Foundation](https://www.udacity.com/course/deep-learning-nanodegree-foundation--nd101)
  4. [Artificial Intelligence](https://www.udacity.com/ai)
+* Training for Kaggle
+ 1. [Practical Deep Learning For Coders, Part 1](http://course.fast.ai/index.html)
+ 2. [Cutting Edge Deep Learning For Coders, Part 2](http://course.fast.ai/part2.html)
 
 * Try Programming contests
- 1. [kaggle-python-tutorial-on-machine-learning](https://www.datacamp.com/community/open-courses/kaggle-python-tutorial-on-machine-learning)
- 2. [kaggle](https://www.kaggle.com/)
+ 1. [kaggle](https://www.kaggle.com/)
