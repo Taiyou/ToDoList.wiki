@@ -1,3 +1,3 @@
 # January 
-### 4th, 6km
-### 6th, 2km
+### 4th, 6km, treadmill
+### 6th, 2km, treadmill
