@@ -5,3 +5,4 @@
 ### 11th, 8.98km, road, thur
 ### 13th, 13.8km, road, Sat
 ### 15th, 3km, treadmill, Mon
+### 17th, 6km, treadmill, Wed
