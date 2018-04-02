@@ -1,6 +1,8 @@
 I leverage [Addicted Salsa](https://www.addicted2salsa.com/videos) to improve my salsa skill.
 I want to do 100 times for practice in 2018.
 
+2/100
+
 ## Beginner 
 [#37 Basic Salsa Dance Hand Juggle](https://www.addicted2salsa.com/videos/beginner?page=2): 4/2,
 
