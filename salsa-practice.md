@@ -1,5 +1,5 @@
-I leverage [Addicted Salsa](https://www.addicted2salsa.com/videos) to improve my salsa skill.
-I want to do 100 times for practice in 2018.
+I leverage [Addicted Salsa](https://www.addicted2salsa.com/videos) to improve my salsa skills.
+I want to do 100 times for practice in 2018, and hopefully complete it.
 
 9/100
 
