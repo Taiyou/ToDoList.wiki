@@ -1,7 +1,7 @@
 I leverage [Addicted Salsa](https://www.addicted2salsa.com/videos) to improve my salsa skills.
 I want to do 100 times for practice in 2018, and hopefully complete it.
 
-9/100
+11/100
 
 ## Beginner 
 1. [#37 Basic Salsa Dance Hand Juggle](https://www.addicted2salsa.com/videos/beginner?page=2): 4/2,
@@ -13,12 +13,12 @@ I want to do 100 times for practice in 2018, and hopefully complete it.
 7. [#61 The Salsa Swing Step](https://www.addicted2salsa.com/videos/lesson/the-salsa-swing-step)
 8. [#52 Sneaking Salsa Turns Into Patterns](https://www.addicted2salsa.com/videos/lesson/sneaking-salsa-turns-into-patterns)
 9. [#44 Learn to Latin Cha Cha Dance](https://www.addicted2salsa.com/videos/lesson/learn-latin-cha-cha-dance-in-minutes)
-10. [Salsa At The Disco](https://www.addicted2salsa.com/videos/lesson/salsa-at-the-disco)
+10. [Salsa At The Disco](https://www.addicted2salsa.com/videos/lesson/salsa-at-the-disco) 4/12,
 
 ## Intermediate
 1. [Aprender a Bailar Salsa - Pasos Avanzados](https://www.youtube.com/watch?v=sDhgn00zmNU) 4/4,
 2. [Forward Travel Salsa Wrap](https://www.addicted2salsa.com/videos/lesson/forward-travel-salsa-wrap): 4/10, 4/11
-3. [Intermediate Salsa Dancing Wrap Move](https://www.addicted2salsa.com/videos/lesson/intermediate-salsa-dancing-wrap-move):
+3. [Intermediate Salsa Dancing Wrap Move](https://www.addicted2salsa.com/videos/lesson/intermediate-salsa-dancing-wrap-move): 4/12
 4. [Blind Hammer Bounce](https://www.addicted2salsa.com/videos/lesson/blind-hammer-bounce)
 5. [#68 The Butterfly Spin for Salsa Dance](https://www.addicted2salsa.com/videos/lesson/the-butterfly-spin-for-salsa-dance)
 6. [#69 Cross Body Lead with Turn](https://www.addicted2salsa.com/videos/lesson/cross-body-lead-with-turn)
