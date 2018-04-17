@@ -13,7 +13,7 @@ I want to do 100 times for practice in 2018, and hopefully complete it.
 7. [#61 The Salsa Swing Step](https://www.addicted2salsa.com/videos/lesson/the-salsa-swing-step)
 8. [#52 Sneaking Salsa Turns Into Patterns](https://www.addicted2salsa.com/videos/lesson/sneaking-salsa-turns-into-patterns)
 9. [#44 Learn to Latin Cha Cha Dance](https://www.addicted2salsa.com/videos/lesson/learn-latin-cha-cha-dance-in-minutes)
-10. [Salsa At The Disco](https://www.addicted2salsa.com/videos/lesson/salsa-at-the-disco) 4/12,
+10. [Salsa At The Disco](https://www.addicted2salsa.com/videos/lesson/salsa-at-the-disco) 4/12, 4/17
 
 ## Intermediate
 1. [Aprender a Bailar Salsa - Pasos Avanzados](https://www.youtube.com/watch?v=sDhgn00zmNU) 4/4, 4/13
