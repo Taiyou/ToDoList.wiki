@@ -6,7 +6,7 @@ I want to do 100 times for practice in 2018, and hopefully complete it.
 ## Beginner (6/10 practised, 6/10 completed)
 1. [#37 Basic Salsa Dance Hand Juggle](https://www.addicted2salsa.com/videos/beginner?page=2): 4/2, 4/12
 2. [Salsa Dance Mixer for Beginners](https://www.addicted2salsa.com/videos/lesson/salsa-dance-mixer-for-beginners): 4/10, 4/11, 4/12
-3. [#86 Bollywood Salsa Dancing](https://www.addicted2salsa.com/videos/lesson/bollywood-salsa-dancing)
+3. [#86 Bollywood Salsa Dancing](https://www.addicted2salsa.com/videos/lesson/bollywood-salsa-dancing): this is same as #85
 4. [Multi-Spin Salsa Pattern](https://www.addicted2salsa.com/videos/lesson/multi-spin-salsa-pattern)
 5. [#66 Basic Right Turn in Salsa Dance](https://www.addicted2salsa.com/videos/lesson/basic-right-turn-in-salsa-dance) done before
 6. [#67 Basic Cross Body Lead in Salsa](https://www.addicted2salsa.com/videos/lesson/basic-cross-body-lead-in-salsa) done before
