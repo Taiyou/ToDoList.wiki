@@ -24,7 +24,7 @@ I want to do 100 times for practice in 2018, and hopefully complete it.
 6. [#69 Cross Body Lead with Turn](https://www.addicted2salsa.com/videos/lesson/cross-body-lead-with-turn) done before
 7. [Getting out of Two-Handed dance holds](https://www.addicted2salsa.com/videos/lesson/salsa-dance-getting-out-of-two-hand-dance-holds)
 8. [#18 The Double-Lock Salsa Combo](https://www.addicted2salsa.com/videos/lesson/salsa-dance-double-lock-salsa-combo)
-9. [#39 The 180° Cross Body Lead with Turn](https://www.addicted2salsa.com/videos/lesson/180-cross-body-lead-with-turn)
+9. [#39 The 180° Cross Body Lead with Turn](https://www.addicted2salsa.com/videos/lesson/180-cross-body-lead-with-turn) done before.
 
 ## Advanced
 1. [#93 The Bouncy Bounce](https://www.addicted2salsa.com/videos/lesson/the-bouncy-bounce): 3/30, 4/3, 4/12
