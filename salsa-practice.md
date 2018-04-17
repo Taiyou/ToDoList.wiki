@@ -22,7 +22,7 @@ I want to do 100 times for practice in 2018, and hopefully complete it.
 4. [Blind Hammer Bounce](https://www.addicted2salsa.com/videos/lesson/blind-hammer-bounce)
 5. [#68 The Butterfly Spin for Salsa Dance](https://www.addicted2salsa.com/videos/lesson/the-butterfly-spin-for-salsa-dance) done before,
 6. [#69 Cross Body Lead with Turn](https://www.addicted2salsa.com/videos/lesson/cross-body-lead-with-turn) done before
-7. [Getting out of Two-Handed dance holds](https://www.addicted2salsa.com/videos/lesson/salsa-dance-getting-out-of-two-hand-dance-holds)
+7. [Getting out of Two-Handed dance holds](https://www.addicted2salsa.com/videos/lesson/salsa-dance-getting-out-of-two-hand-dance-holds) 4/17
 8. [#18 The Double-Lock Salsa Combo](https://www.addicted2salsa.com/videos/lesson/salsa-dance-double-lock-salsa-combo)
 9. [#39 The 180° Cross Body Lead with Turn](https://www.addicted2salsa.com/videos/lesson/180-cross-body-lead-with-turn) done before.
 
