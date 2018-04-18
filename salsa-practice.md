@@ -1,13 +1,13 @@
 I leverage [Addicted Salsa](https://www.addicted2salsa.com/videos) to improve my salsa skills.
 I want to do 100 times for practice in 2018, and hopefully complete it.
 
-13/100
+15/100
 
 ## Beginner (6/10 practised, 6/10 completed)
 1. [#37 Basic Salsa Dance Hand Juggle](https://www.addicted2salsa.com/videos/beginner?page=2): 4/2, 4/12
 2. [Salsa Dance Mixer for Beginners](https://www.addicted2salsa.com/videos/lesson/salsa-dance-mixer-for-beginners): 4/10, 4/11, 4/12
 3. [#86 Bollywood Salsa Dancing](https://www.addicted2salsa.com/videos/lesson/bollywood-salsa-dancing): this is same as #85
-4. [Multi-Spin Salsa Pattern](https://www.addicted2salsa.com/videos/lesson/multi-spin-salsa-pattern)
+4. [Multi-Spin Salsa Pattern](https://www.addicted2salsa.com/videos/lesson/multi-spin-salsa-pattern): 4/18
 5. [#66 Basic Right Turn in Salsa Dance](https://www.addicted2salsa.com/videos/lesson/basic-right-turn-in-salsa-dance) done before
 6. [#67 Basic Cross Body Lead in Salsa](https://www.addicted2salsa.com/videos/lesson/basic-cross-body-lead-in-salsa) done before
 7. [#61 The Salsa Swing Step](https://www.addicted2salsa.com/videos/lesson/the-salsa-swing-step)
@@ -28,7 +28,7 @@ I want to do 100 times for practice in 2018, and hopefully complete it.
 10. [#78 Pass Behind the Back Lock](https://www.addicted2salsa.com/videos/lesson/pass-behind-the-back-lock)
 11. [#68 Basic Salsa Dance Dip](https://www.addicted2salsa.com/videos/lesson/basic-salsa-dance-dip)
 12. [#56 Salsa Cuddle Body Lead Move](https://www.addicted2salsa.com/videos/lesson/salsa-cuddle-body-lead-move)
-13. [#17 Getting out of Hammer-Locks](https://www.addicted2salsa.com/videos/lesson/salsa-dance-getting-out-of-hammerlocks-video)
+13. [#17 Getting out of Hammer-Locks](https://www.addicted2salsa.com/videos/lesson/salsa-dance-getting-out-of-hammerlocks-video) 4/18,
 14. [#16 Short-Stride Salsa Dance Combo](https://www.addicted2salsa.com/videos/lesson/sexy-salsa-dancing-short-stride-salsa-dance-combo)
 15. [#15 The Submarine ‘boop’ Combo](https://www.addicted2salsa.com/videos/lesson/salsa-dance-move-submarine-combo)
 16. [#40 More Fun Loop-Over Locks](https://www.addicted2salsa.com/videos/lesson/more-fun-loop-over-locks)
