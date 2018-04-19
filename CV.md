@@ -1,5 +1,15 @@
+## Experience
+
+## Publications.
+None
+
 ## Seminar or lectures.
+
 ## Poster Presentations
+- SfN, 2017
+- Naito conference, 2017
+- SfN, 2016
+- benial, 2013
 
 ## Award
 - Excellent poster award in 44th Naito Conference, Oct 2017, Naito foundation
@@ -13,7 +23,10 @@
 - Apr 2018 – Present: cooperation staff in 意識の構造についての神経現象学的研究（基盤研究C） supported by Grant-in-Aid for Scientific Research C (by the main organizer, Dr. Niikawa)
 - Apr 2016 – Mar 2018: cooperation staff in 科学的意識研究の方法論的基礎の哲学的検討：プロセス論的アプローチの確立に向けて supported by Grant-in-Aid for Challenging Exploratory Research (by the main organizer, Dr. Niikawa). 
 
-## others
+## Participations
+- 2015
+
+## Others
 - `Hiroaki Hamada`. At Sunset. The Naito Foundation Report. vol.101 2018.March.
 - `Hiroaki Hamada`, and Ray Lee. A report about participation in ISSA. Prediction & Decision Making Project News Letter vol9. 2016.March.
 - Wang, Jexin., Reinke, Chris., and `Hiroaki Hamada`. Grant-in Aid for Scientific Research on Innovative Areas:Elucidation of the Neural Computation for Prediction and Decision Making, The 6th Research Area Meeting, Tutorial. Prediction & Decision Making Project News Letter vol5. 2014.March.
