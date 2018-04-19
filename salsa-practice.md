@@ -1,4 +1,7 @@
-I leverage [Addicted Salsa](https://www.addicted2salsa.com/videos) to improve my salsa skills.
+I leverage 
+- [Addicted Salsa](https://www.addicted2salsa.com/videos) to improve my salsa skills.
+- [20 Moves of Salsa with Names - "Trucutu" song](https://www.youtube.com/watch?v=r879DgB36XU&list=RDr879DgB36XU&t=9)
+- [10 advanced salsa patterns in just 4 minutes](https://www.youtube.com/watch?v=-qXf2WEJdCY)
 I want to do 100 times for practice in 2018, and hopefully complete it.
 
 15/100
