@@ -15,4 +15,5 @@
 
 ## others
 - Hiroaki Hamada. At Sunset. The Naito Foundation Report. vol.101 2018.March.
-- 
+
+- Wang, Jexin., Reinke, Chris., 'Hiroaki Hamada'. Grant-in Aid for Scientific Research on Innovative Areas:Elucidation of the Neural Computation for Prediction and Decision Making, The 6th Research Area Meeting, Tutorial. Prediction & Decision Making Project News Letter vol5. 2014.March
