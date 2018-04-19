@@ -1,6 +1,6 @@
 ## Experience
 - 2012-    : Ph.D Science and Technology, Okinawa Institute of Science and Technology.
- - Thesis project: Serotonergic Control of Brain-wide Dynamics (supervised by Prof. Doya)
+  - Thesis project: Serotonergic Control of Brain-wide Dynamics (supervised by Prof. Doya)
 - 2008-2012: BA. Human Science, Waseda University
 
 ## Publications.
