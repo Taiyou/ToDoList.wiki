@@ -28,6 +28,7 @@ None
 
 ## Participations
 - Martinos Center for Biomedical Imaging Connectivity Course. October 26-30, 2015.
+- Riken BSI Summer School. 2014.
 
 ## Others
 - `Hiroaki Hamada`. At Sunset. The Naito Foundation Report. vol.101 2018.March.
