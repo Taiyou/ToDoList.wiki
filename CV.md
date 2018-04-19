@@ -24,7 +24,7 @@ None
 - Apr 2016 – Mar 2018: cooperation staff in 科学的意識研究の方法論的基礎の哲学的検討：プロセス論的アプローチの確立に向けて supported by Grant-in-Aid for Challenging Exploratory Research (by the main organizer, Dr. Niikawa). 
 
 ## Participations
-- 2015
+- Martinos Center for Biomedical Imaging Connectivity Course. October 26-30, 2015.
 
 ## Others
 - `Hiroaki Hamada`. At Sunset. The Naito Foundation Report. vol.101 2018.March.
