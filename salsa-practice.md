@@ -46,7 +46,7 @@ I want to do 100 times for practice in 2018, and hopefully complete it.
 7. [#51 Advanced Salsa Dance Hand Flicks](https://www.addicted2salsa.com/videos/lesson/advanced-salsa-dance-hand-flicks)
 8. [#55 Cross Body Lead Flick Lock](https://www.addicted2salsa.com/videos/lesson/cross-body-lead-flick-lock)
 9. [#58 Salsa Dancing Knot Combinations](https://www.addicted2salsa.com/videos/lesson/latin-dance-knot-combinations)
-10. [#59 The Oliver Salsa Turn](https://www.addicted2salsa.com/videos/lesson/the-oliver-salsa-turn)
+10. [#59 The Oliver Salsa Turn](https://www.addicted2salsa.com/videos/lesson/the-oliver-salsa-turn): 4/20
 11. [#62 The Hammerlock Flip Move](https://www.addicted2salsa.com/videos/lesson/the-hammerlock-flip-move)
 12. [#76 The Patternito](https://www.addicted2salsa.com/videos/lesson/the-patternito)
 13. [#82 Salsa Shines in Social Dancing](https://www.addicted2salsa.com/videos/lesson/salsa-shines-in-social-dancing)
