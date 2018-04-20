@@ -31,9 +31,9 @@ By Hiroaki Hamada, OIST, 2018/March/31st
 [Open AI](https://gym.openai.com/)
 
 ## Online project
-[Machine Learning Nanodegree by Udacity](https://www.udacity.com/course/machine-learning-engineer-nanodegree--nd009t)
-[Artificial Intelligence Nanodegree by Udacity](https://www.udacity.com/course/ai-artificial-intelligence-nanodegree--nd898)
+- [Machine Learning Nanodegree by Udacity](https://www.udacity.com/course/machine-learning-engineer-nanodegree--nd009t)
+- [Artificial Intelligence Nanodegree by Udacity](https://www.udacity.com/course/ai-artificial-intelligence-nanodegree--nd898)
 
 ## Data Analysis Competition
-[Kaggle](https://www.kaggle.com/)
-[DeepAnlytics](https://deepanalytics.jp/)
+- [Kaggle](https://www.kaggle.com/)
+- [DeepAnlytics](https://deepanalytics.jp/)
