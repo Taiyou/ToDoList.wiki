@@ -4,9 +4,9 @@ I leverage
 - [10 advanced salsa patterns in just 4 minutes](https://www.youtube.com/watch?v=-qXf2WEJdCY)
 I want to do 100 times for practice in 2018, and hopefully complete it.
 
-15/100
+17/100
 
-## Beginner (7/10 practised, 6/10 completed)
+## Beginner (8/11 practised, 6/11 completed)
 1. [#37 Basic Salsa Dance Hand Juggle](https://www.addicted2salsa.com/videos/beginner?page=2): 4/2, 4/12
 2. [Salsa Dance Mixer for Beginners](https://www.addicted2salsa.com/videos/lesson/salsa-dance-mixer-for-beginners): 4/10, 4/11, 4/12
 3. [#86 Bollywood Salsa Dancing](https://www.addicted2salsa.com/videos/lesson/bollywood-salsa-dancing): this is same as #85
@@ -17,7 +17,7 @@ I want to do 100 times for practice in 2018, and hopefully complete it.
 8. [#52 Sneaking Salsa Turns Into Patterns](https://www.addicted2salsa.com/videos/lesson/sneaking-salsa-turns-into-patterns) done before
 9. [#44 Learn to Latin Cha Cha Dance](https://www.addicted2salsa.com/videos/lesson/learn-latin-cha-cha-dance-in-minutes)
 10. [Salsa At The Disco](https://www.addicted2salsa.com/videos/lesson/salsa-at-the-disco) 4/12, 4/17
-11. [Titanic (options)]
+11. [Titanic (options)]: 4/23
 
 ## Intermediate (10/16 practised, 10/16 completed)
 1. [Aprender a Bailar Salsa - Pasos Avanzados](https://www.youtube.com/watch?v=sDhgn00zmNU) 4/4, 4/13
@@ -47,7 +47,7 @@ I want to do 100 times for practice in 2018, and hopefully complete it.
 7. [#51 Advanced Salsa Dance Hand Flicks](https://www.addicted2salsa.com/videos/lesson/advanced-salsa-dance-hand-flicks)
 8. [#55 Cross Body Lead Flick Lock](https://www.addicted2salsa.com/videos/lesson/cross-body-lead-flick-lock)
 9. [#58 Salsa Dancing Knot Combinations](https://www.addicted2salsa.com/videos/lesson/latin-dance-knot-combinations)
-10. [#59 The Oliver Salsa Turn](https://www.addicted2salsa.com/videos/lesson/the-oliver-salsa-turn): 4/20
+10. [#59 The Oliver Salsa Turn](https://www.addicted2salsa.com/videos/lesson/the-oliver-salsa-turn): 4/20, 4/23
 11. [#62 The Hammerlock Flip Move](https://www.addicted2salsa.com/videos/lesson/the-hammerlock-flip-move)
 12. [#76 The Patternito](https://www.addicted2salsa.com/videos/lesson/the-patternito)
 13. [#82 Salsa Shines in Social Dancing](https://www.addicted2salsa.com/videos/lesson/salsa-shines-in-social-dancing)
