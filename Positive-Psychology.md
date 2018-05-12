@@ -26,7 +26,20 @@ I started reminding good things that happened that day even before this course s
  - not all positive are optimal
  - there are some negative emotion leads to positive outcomes.
  - positive psychology is complementary to main stream psychology.
-- Write down sometimes when positive emotions are not appropriate 
+## Write down sometimes when positive emotions are not appropriate 
  - when you are or your friends are in danger
 - ratio between positive and negative emotions are important.
-- 
+## Emotional intelligence
+ - perceiving emotion
+ - using emotion to facilitate thought
+ - understanding emotions
+ - managing emotions
+## Fred Bryant and Joseph Veroff
+ - savoring: process of attending to appreciating and enhancing positive experiences, second order experiences
+## factors affecting the intensity of enjoyment experienced,
+ 1. duration of experience
+ 2. stress reduction
+ 3. complexity 
+ 4. degree of attentional focus
+ 5. balanced self-monitoring
+ 6. social connections
