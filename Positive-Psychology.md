@@ -6,3 +6,8 @@
 2. [The Creative Life and Well-Being](https://blogs.scientificamerican.com/beautiful-minds/the-creative-life-and-well-being/)
 3. [Myers-Briggs or VIA Survey (Character Strengths)?](https://www.psychologytoday.com/us/blog/what-matters-most/201405/myers-briggs-or-survey-character-strengths)
 4. [Myers-Briggs or VIA Survey (Character Strengths)?](https://www.psychologytoday.com/blog/what-matters-most/201405/myers-briggs-or-survey-character-strengths)
+
+## Course 2
+### Week1
+- Barbara Fredrickson: positive emotion means not just only outcomes but also means.
+- 
