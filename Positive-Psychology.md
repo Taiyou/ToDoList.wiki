@@ -43,3 +43,17 @@ I started reminding good things that happened that day even before this course s
  4. degree of attentional focus
  5. balanced self-monitoring
  6. social connections
+
+## Savoring by 
+- world-focused savoring
+ 1. marveling: savoring feelings of awe
+- self-focused savoring
+ 1. Thanksgiving: process of savoring feelings of gratitude
+ 2. basking: savoring feelings of pride
+ 3. Luxuriating: savoring feelings of pleasure
+
+## The next time you feel a strong emotion, try to manage it to fit the context.
+Is this an emotion you want to increase and prolong? If so, how can you allow it to grow without forcing it?
+Is this an emotion you want to decrease? If so, how can you move away from it without losing out on any positive outcomes from the situation?
+What insights can you share from this experience about how to manage emotions effectively?
+Share your experience applying the exercise at the end of the week with your peers.
