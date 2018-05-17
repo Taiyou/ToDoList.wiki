@@ -35,12 +35,12 @@ I want to do 100 times for practice in 2018, and hopefully complete it.
 13. [#17 Getting out of Hammer-Locks](https://www.addicted2salsa.com/videos/salsa-dance-getting-out-of-hammerlocks-video) 4/18,
 14. [#16 Short-Stride Salsa Dance Combo](https://www.addicted2salsa.com/videos/sexy-salsa-dancing-short-stride-salsa-dance-combo)
 15. [#15 The Submarine ‘boop’ Combo](https://www.addicted2salsa.com/videos/salsa-dance-move-submarine-combo)
-16. [#40 More Fun Loop-Over Locks](https://www.addicted2salsa.com/videos/more-fun-loop-over-locks)
+16. [#40 More Fun Loop-Over Locks](https://www.addicted2salsa.com/videos/more-fun-loop-over-locks) 5/12
 
-## Advanced (3/18 practised, 1/18 completed)
+## Advanced (4/18 practised, 1/18 completed)
 1. [#93 The Bouncy Bounce](https://www.addicted2salsa.com/videos/the-bouncy-bounce): 3/30, 4/3, 4/12
 2. [#85 Lock Twirl Hand Switch](https://www.youtube.com/watch?v=j4u6XCHCcoI) 4/6
-3. [#72 Hand Juggle Slingshot](https://www.addicted2salsa.com/videos/hand-juggle-slingshot)
+3. [#72 Hand Juggle Slingshot](https://www.addicted2salsa.com/videos/hand-juggle-slingshot) 5/17
 4. [#36 Advanced Salsa Dancing Moves](https://www.addicted2salsa.com/videos/how-to-do-complex-salsa-dancing-turn-patterns)
 5. [#46 Mambo Style Salsa Dance Moves](https://www.addicted2salsa.com/videos/mambo-styled-salsa-dance-moves)
 6. [#48 Men's Styling for Salsa Dancing](https://www.addicted2salsa.com/videos/mens-styling-for-salsa-dancing)
