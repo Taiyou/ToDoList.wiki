@@ -31,7 +31,7 @@ I want to do 100 times for practice in 2018, and hopefully complete it.
 9. [#39 The 180° Cross Body Lead with Turn](https://www.addicted2salsa.com/videos/180-cross-body-lead-with-turn) done before.
 10. [#78 Pass Behind the Back Lock](https://www.addicted2salsa.com/videos/pass-behind-the-back-lock): 4/19,
 11. [#68 Basic Salsa Dance Dip](https://www.addicted2salsa.com/videos/basic-salsa-dance-dip)
-12. [#56 Salsa Cuddle Body Lead Move](https://www.addicted2salsa.com/videos/salsa-cuddle-body-lead-move)
+12. [#56 Salsa Cuddle Body Lead Move](https://www.addicted2salsa.com/videos/salsa-cuddle-body-lead-move) 5/16
 13. [#17 Getting out of Hammer-Locks](https://www.addicted2salsa.com/videos/salsa-dance-getting-out-of-hammerlocks-video) 4/18,
 14. [#16 Short-Stride Salsa Dance Combo](https://www.addicted2salsa.com/videos/sexy-salsa-dancing-short-stride-salsa-dance-combo)
 15. [#15 The Submarine ‘boop’ Combo](https://www.addicted2salsa.com/videos/salsa-dance-move-submarine-combo)
