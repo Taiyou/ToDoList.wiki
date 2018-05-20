@@ -21,4 +21,5 @@
 21. make my own research laboratory for younger people and Business
 22. help kids in Okinawa
 23. go to Music live with my partner
-24.  
+24. write a book
+
