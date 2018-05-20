@@ -128,3 +128,49 @@ Thinking things through and examining them from all sides are important aspects 
 - Be able to apply, analyze, and evaluate a strength matrix.
 - Be able to deliberately apply their signature strengths at home, work, and play.
 - Understand the concept of strengths conversations and applying strengths in romantic relationships.
+
+## Week 4
+### Choosing Life Goals
+- Grit: the power and passion of perserverance, Angela Duckworth
+- Three steps for cultivating our interests
+ 1. discovering
+ 2. development
+ 3. deepening
+### Choosing goals to support well-being
+- Succeed: how of happiness by Sona
+1. intrinsic vs. extrinsic goals
+2. recommends choosing flexible and appropriate goals
+3. recommends choosing goals leading to a new activity rather than goals for improving our circumstances.
+- Succeed: How we can reach our goal by Heidi grant halvorson
+1. Why versus what goals
+2. be good versus get better goals
+- set realistic (something you can achieve)
+3. prevention versus promotion goals
+- try promotion goals more.
+### Following through on the goals we choose
+- Hope theory, making hope happen
+The Pscyhology of hope: you can get there from here by Rick Snyder
+- defines hope as  "the sum of the mental will power and waypower that you have for your goal"
+1. goals
+2. willpower
+3. waypower
+### Flow
+Garriefle oettingen and peter gollwitzer have developed a technique for goal setting they call.
+- wish
+- outcome
+- obstable
+- plan
+
+### Peer-graded Assignment
+- Remember that Sonja Lyubomirsky noted six specific benefits of goal setting for well-being.
+- Understand how goal setting can contribute to well-being.
+- Understand how Positive Interventions can be means of achieving goals and increasing well-being.
+- Be able to analyze how the learner already uses goals in their life.
+- Remember George Doran and his research applied SMART goal setting to meet performance targets.
+- Be able to remember that SMART goals are: Specific, Measurable, Assignable, Realistic, and Time Related.
+- Understand what Angela Duckworth means by discovering passion, developing interests, and deepening skills to make life goals gritty.
+- Understand how performance goals and life goals can differ.
+- Understand how intrinsic and extrinsic goals differ.
+- Be able to apply different goal setting processes to create individual goals that are more effective than the learner’s current goals in promoting well-being.
+- Remember and understand Hope Theory.
+- Remember that Gabriele Oettingen and Peter Gollwitzer developed a technique for goal setting they call WOOP (Wish, Outcome, Obstacle, Plan).
