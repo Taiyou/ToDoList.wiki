@@ -19,7 +19,7 @@ I want to do 100 times for practice in 2018, and hopefully complete it.
 10. [Salsa At The Disco](https://www.addicted2salsa.com/videos/salsa-at-the-disco) 4/12, 4/17
 11. [Titanic (options)]: 4/23
 
-## Intermediate (11/16 practised, 10/16 completed)
+## Intermediate (13/16 practised, 10/16 completed)
 1. [Aprender a Bailar Salsa - Pasos Avanzados](https://www.youtube.com/watch?v=sDhgn00zmNU) 4/4, 4/13
 2. [Forward Travel Salsa Wrap](https://www.addicted2salsa.com/videos/forward-travel-salsa-wrap): 4/10, 4/11, 4/13,
 3. [Intermediate Salsa Dancing Wrap Move](https://www.addicted2salsa.com/videos/intermediate-salsa-dancing-wrap-move): 4/12,4/13
@@ -30,7 +30,7 @@ I want to do 100 times for practice in 2018, and hopefully complete it.
 8. [#18 The Double-Lock Salsa Combo](https://www.addicted2salsa.com/videos/salsa-dance-double-lock-salsa-combo/) 5/10
 9. [#39 The 180° Cross Body Lead with Turn](https://www.addicted2salsa.com/videos/180-cross-body-lead-with-turn) done before.
 10. [#78 Pass Behind the Back Lock](https://www.addicted2salsa.com/videos/pass-behind-the-back-lock): 4/19,
-11. [#68 Basic Salsa Dance Dip](https://www.addicted2salsa.com/videos/basic-salsa-dance-dip)
+11. [#68 Basic Salsa Dance Dip](https://www.addicted2salsa.com/videos/basic-salsa-dance-dip): 
 12. [#56 Salsa Cuddle Body Lead Move](https://www.addicted2salsa.com/videos/salsa-cuddle-body-lead-move) 5/16
 13. [#17 Getting out of Hammer-Locks](https://www.addicted2salsa.com/videos/salsa-dance-getting-out-of-hammerlocks-video) 4/18,
 14. [#16 Short-Stride Salsa Dance Combo](https://www.addicted2salsa.com/videos/sexy-salsa-dancing-short-stride-salsa-dance-combo)
