@@ -22,4 +22,7 @@
 22. help kids in Okinawa
 23. go to Music live with my partner
 24. write a book
-
+25. visit more than 20 countries in life (U.S., U.K, Taiwan, Australia, Austria, Germany, Belgium, South Korea, Netherlands)
+26. have a domestic trip with my partner
+27. run 10000 km in total
+28. 
