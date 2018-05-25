@@ -37,14 +37,14 @@ I want to do 100 times for practice in 2018, and hopefully complete it.
 15. [#15 The Submarine ‘boop’ Combo](https://www.addicted2salsa.com/videos/salsa-dance-move-submarine-combo)
 16. [#40 More Fun Loop-Over Locks](https://www.addicted2salsa.com/videos/more-fun-loop-over-locks) 5/12
 
-## Advanced (5/18 practised, 1/18 completed)
+## Advanced (6/18 practised, 1/18 completed)
 1. [#93 The Bouncy Bounce](https://www.addicted2salsa.com/videos/the-bouncy-bounce): 3/30, 4/3, 4/12
 2. [#85 Lock Twirl Hand Switch](https://www.youtube.com/watch?v=j4u6XCHCcoI) 4/6
 3. [#72 Hand Juggle Slingshot](https://www.addicted2salsa.com/videos/hand-juggle-slingshot) 5/17
 4. [#36 Advanced Salsa Dancing Moves](https://www.addicted2salsa.com/videos/how-to-do-complex-salsa-dancing-turn-patterns)
 5. [#46 Mambo Style Salsa Dance Moves](https://www.addicted2salsa.com/videos/mambo-styled-salsa-dance-moves)
 6. [#48 Men's Styling for Salsa Dancing](https://www.addicted2salsa.com/videos/mens-styling-for-salsa-dancing)
-7. [#51 Advanced Salsa Dance Hand Flicks](https://www.addicted2salsa.com/videos/advanced-salsa-dance-hand-flicks)
+7. [#51 Advanced Salsa Dance Hand Flicks](https://www.addicted2salsa.com/videos/advanced-salsa-dance-hand-flicks): 5/25,
 8. [#55 Cross Body Lead Flick Lock](https://www.addicted2salsa.com/videos/cross-body-lead-flick-lock)
 9. [#58 Salsa Dancing Knot Combinations](https://www.addicted2salsa.com/videos/latin-dance-knot-combinations)
 10. [#59 The Oliver Salsa Turn](https://www.addicted2salsa.com/videos/the-oliver-salsa-turn): 4/20, 4/23
