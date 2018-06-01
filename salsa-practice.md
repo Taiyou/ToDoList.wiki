@@ -50,7 +50,7 @@ I want to do 100 times for practice in 2018, and hopefully complete it.
 10. [#59 The Oliver Salsa Turn](https://www.addicted2salsa.com/videos/the-oliver-salsa-turn): 4/20, 4/23
 11. [#62 The Hammerlock Flip Move](https://www.addicted2salsa.com/videos/the-hammerlock-flip-move): 5/23, 5/30
 12. [#76 The Patternito](https://www.addicted2salsa.com/videos/the-patternito):
-13. [#82 Salsa Shines in Social Dancing](https://www.addicted2salsa.com/videos/salsa-shines-in-social-dancing)
+13. [#82 Salsa Shines in Social Dancing](https://www.addicted2salsa.com/videos/salsa-shines-in-social-dancing): 6/1
 14. [#83 More Advanced Salsa Dance Moves](https://www.addicted2salsa.com/videos/more-advanced-salsa-dance-moves): 6/1
 15. [#87 Lock-n-Load Combo (optional On two)](https://www.addicted2salsa.com/videos/lock-n-load-combo)
 16. [#90 Teacups Salsa Dance Move](https://www.addicted2salsa.com/videos/teacups-salsa-dance-move)
