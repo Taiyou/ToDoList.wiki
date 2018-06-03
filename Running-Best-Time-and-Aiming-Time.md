@@ -1,5 +1,5 @@
 ## Best time
-- 1k: 3:43, 2018/May/2nd
+- 1k: 3:22, 2018/June/3rd
 - 3k: 11:48(3:56 mpk), 2018/May/13th, Toyosaki
 - 5k: 20:30 (4:08 mpk), 2018/April/29th, Zampa
 - 10k: 44:10, 2017/April/1st
