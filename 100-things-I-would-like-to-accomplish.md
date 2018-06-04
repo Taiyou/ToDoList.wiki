@@ -19,10 +19,10 @@
 19. learn Spanish
 20. start my own company
 21. make my own research laboratory for younger people and Business
-22. help kids in Okinawa
+22. help kids in Okinawa (How should I quantify it?)
 23. go to Music live with my partner
 24. write a book
 25. visit more than 20 countries in life (U.S., U.K, Taiwan, Australia, Austria, Germany, Belgium, South Korea, Netherlands)
 26. have a domestic trip with my partner
 27. run 10000 km in total
-28. 
+28. support people's business (how should I quantify it?)
