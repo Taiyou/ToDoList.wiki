@@ -37,7 +37,7 @@ I want to do 100 times for practice in 2018, and hopefully complete it.
 15. [#15 The Submarine ‘boop’ Combo](https://www.addicted2salsa.com/videos/salsa-dance-move-submarine-combo)
 16. [#40 More Fun Loop-Over Locks](https://www.addicted2salsa.com/videos/more-fun-loop-over-locks) 5/12
 
-## Advanced (7/18 practised, 3/18 completed)
+## Advanced (10/18 practised, 3/18 completed)
 1. [#93 The Bouncy Bounce](https://www.addicted2salsa.com/videos/the-bouncy-bounce): 3/30, 4/3, 4/12
 2. [#85 Lock Twirl Hand Switch](https://www.youtube.com/watch?v=j4u6XCHCcoI): 4/6
 3. [#72 Hand Juggle Slingshot](https://www.addicted2salsa.com/videos/hand-juggle-slingshot): 5/17
