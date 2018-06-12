@@ -1,12 +1,22 @@
-## Experience
+## Degree
 - 2012-    : Ph.D Science and Technology, Okinawa Institute of Science and Technology.
   - Thesis project: Serotonergic Control of Brain-wide Dynamics (supervised by Prof. Doya)
 - 2008-2012: BA. Human Science, Waseda University
+
+## Experience:
+- 2012-2013: lab rotations
+1. functional imaging of cortico-thalamic projections with two photon microscopy (under Associate Prof. Kuhn) 
+2. a computational model of dopamine and serotonin interactions (under Prof. Doya)
+3. modeling geothermal heat (under Associate Prof. Chakraborty)
+- 2012: Research Intern, Computational Neurobiology laboratory, Salk Institute (under Prof. Sejnowski)
+- 2012: Research Intern, Neural Computation Unit, Okinawa Institute of Science and Technology (under Prof. Doya)
+- 2011-2012: Research Assistant, Tokyo Institute of Technology (under Associate Prof. Sese)
 
 ## Publications.
 None
 
 ## Seminar or lectures.
+invited talk by Tanaka-sensei
 
 ## Poster Presentations
 - SfN, 2017
@@ -19,7 +29,7 @@ None
 - A Excellent Essay in OIST Essay Contest, Mar 2011, Okinawa Institute of Science and Technology
 
 ## Grants
-- Research grant from Naito Foundation, Mar 2018- , Naito Foundation.
+- Research grant from Naito Foundation, Mar 2018-, Naito Foundation.
 - OIST Fellowship, 2012-Sep to 2018-June
 
 ## Grant Projects
