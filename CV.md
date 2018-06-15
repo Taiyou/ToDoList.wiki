@@ -48,6 +48,10 @@ invited talk by Tanaka-sensei
 - Wang, Jexin., Reinke, Chris., and `Hiroaki Hamada`. Grant-in Aid for Scientific Research on Innovative Areas:Elucidation of the Neural Computation for Prediction and Decision Making, The 6th Research Area Meeting, Tutorial. Prediction & Decision Making Project News Letter vol5. 2014.March.
 - `Hiroaki Hamada`. 海外サイエンス・実況中継】沖縄科学技術大学院大学(OIST)プログラム紹介. Kagakusha.net. 2012.Oct
 
-## Certificate
+## Certificate:
 - Deep Learning Nano-degree (Udacity)
 - Deep Learning Specialization (Coursera)
+
+## Language:
+- English: Professional
+- Japanese: Native
