@@ -21,7 +21,8 @@ None
 - Takuya Niikawa, Katsunori Miyahara, `Hiroaki Hamada`, Satoshi Nisida, (2017) “Phenomenological Training in the wood of illusions: a methodological proposal for neurophenomenology”, The 21st Annual Meeting for the Association for the Scientific Study of Consciousness, Beijing, China.
 - Katsunori Miyahara, Takuya Niikawa,`Hiroaki Hamada`, and Satoshi Nishida, (2017) “Phenomenological distinctions and structural isomorphism: A phenomenological critique of the integrated information theory of consciousness”, The Science of Consciousness 2017, San Diego, USA.
 - SfN, 2016
-- benial, 2013
+- benial, 2016
+- 2013
 
 ## Seminar or lectures.
 invited talk by Tanaka-sensei
