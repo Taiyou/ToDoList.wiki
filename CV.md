@@ -9,7 +9,7 @@ As the collaborative projects, I also work on the projects about
 - development of an interview method to report conscious experience (Dr. Miyahara (Harvard U.), Dr. Niikawa, Dr. Nishida (NICT))
 - relationship between human resting-state dynamic brain pattern and emotional scores (Dr. Tsukada)
 
-## Degree
+## Education
 - 2012-    : Ph.D Science and Technology, Okinawa Institute of Science and Technology.
   - Thesis project: Serotonergic Control of Brain-wide Dynamics (supervised by Prof. Doya)
 - 2008-2012: BA. Human Science, Waseda University
