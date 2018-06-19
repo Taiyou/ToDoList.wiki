@@ -16,13 +16,26 @@
 None
 
 ## Reviewed Poster Presentation
-- SfN, 2017
-- Naito conference, 2017
-- Takuya Niikawa, Katsunori Miyahara, `Hiroaki Hamada`, Satoshi Nisida, (2017) “Phenomenological Training in the wood of illusions: a methodological proposal for neurophenomenology”, The 21st Annual Meeting for the Association for the Scientific Study of Consciousness, Beijing, China.
-- Katsunori Miyahara, Takuya Niikawa,`Hiroaki Hamada`, and Satoshi Nishida, (2017) “Phenomenological distinctions and structural isomorphism: A phenomenological critique of the integrated information theory of consciousness”, The Science of Consciousness 2017, San Diego, USA.
-- SfN, 2016
-- benial, 2016
-- 2013
+7. SfN, 2017
+6. Naito conference, 2017
+5. Takuya Niikawa, Katsunori Miyahara, `Hiroaki Hamada`, Satoshi Nisida, (2017) “Phenomenological Training in the wood of illusions: a methodological proposal for neurophenomenology”, The 21st Annual Meeting for the Association for the Scientific Study of Consciousness, Beijing, China.
+4. Katsunori Miyahara, Takuya Niikawa,`Hiroaki Hamada`, and Satoshi Nishida, (2017) “Phenomenological distinctions and structural isomorphism: A phenomenological critique of the integrated information theory of consciousness”, The Science of Consciousness 2017, San Diego, USA.
+3. SfN, 2016
+2. `Hamada, H.`, Sakai, Y., Takata, N., Hikishima, K., Tanaka, K., and Doya, K. (2016) Mapping Functional
+Whole-Brain Networks in an Awake State of Mice. The39th Annual Meeting of the Japan Neuroscience.
+Society, Yokohama, Japan.
+1. `Hamada, H.`, Kuhn, B., and Arbuthnott, G. (2013) Finding active projections in a terminal system. Imaging the brain at different scales: How to integrate multi-scale structural information?, Antwerp, Belgium.
+
+## Invited Oral Presentations:
+- `濱田太陽` (2016) マウスにおける内在性機能ネットワークの解析とその計算論的応用について」,
+第二回マウス精神疾患モデル MRI 研究会, 仙台.
+- `濱田太陽` (2015) OIST における MRI 環境とその応用, 第一回マウス精神疾患モデル MRI 研究
+会,東京.
+
+## Other presentations
+2. `Hamada, H.`, Sakai, Y., Takata, N., Hikishima, K., Tanaka, K. and Doya, K. (2015)
+Large-Scale Functional Networks of Mice: Preparation and Preliminary Results, The 9th Research Area Meeting "Prediction and Decision Making", Okinawa, Japan.
+1. `Hamada, H.` and Doya K. (2014) A Firing Rate Model Integrating Neuromodulators’ Release and Reuptake. Systems Neurobiology Spring School, Kyoto, Japan.
 
 ## Seminar or lectures.
 invited talk by Tanaka-sensei
