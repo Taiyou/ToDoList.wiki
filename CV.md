@@ -1,3 +1,14 @@
+## Status
+I am currently looking for a job.
+
+## Introduction
+I am Hiroaki Hamada, Ph.D candidate at Okinawa Institute of Science and Technology. My research interest is about systems neuroscience and positive psychology.
+I currently work on resting-state rodent and human fMRI studies. My Ph.D projects about how serotonin regulate brain-wide dynamics with pharmacology and optogenetics.
+
+As the collaborative projects, I also work on the projects about
+- development of an interview method to report conscious experience (Dr. Miyahara (Harvard U.), Dr. Niikawa, Dr. Nishida (NICT))
+- relationship between human resting-state dynamic brain pattern and emotional scores (Dr. Tsukada)
+
 ## Degree
 - 2012-    : Ph.D Science and Technology, Okinawa Institute of Science and Technology.
   - Thesis project: Serotonergic Control of Brain-wide Dynamics (supervised by Prof. Doya)
@@ -63,6 +74,8 @@ Large-Scale Functional Networks of Mice: Preparation and Preliminary Results, Th
 - Deep Learning Nano-degree (Udacity)
 - Deep Learning Specialization (Coursera)
 
-## Language:
+## Skills
+- fMRI, data analysis, statistics
+- programming: python, MATLAB, Latex
 - English: Professional
 - Japanese: Native
