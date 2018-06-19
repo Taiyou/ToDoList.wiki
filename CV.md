@@ -37,9 +37,6 @@ Society, Yokohama, Japan.
 Large-Scale Functional Networks of Mice: Preparation and Preliminary Results, The 9th Research Area Meeting "Prediction and Decision Making", Okinawa, Japan.
 - `Hamada, H.` and Doya K. (2014) A Firing Rate Model Integrating Neuromodulators’ Release and Reuptake. Systems Neurobiology Spring School, Kyoto, Japan.
 
-## Seminar or lectures.
-invited talk by Tanaka-sensei
-
 ## Award
 - Excellent poster award in 44th Naito Conference, Oct 2017, Naito foundation
 - A Excellent Essay in OIST Essay Contest, Mar 2011, Okinawa Institute of Science and Technology
