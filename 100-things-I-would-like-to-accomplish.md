@@ -26,3 +26,4 @@
 26. have a domestic trip with my partner
 27. run 10000 km in total
 28. support people's business (how should I quantify it?)
+29. start investment
